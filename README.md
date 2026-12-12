@@ -1,4 +1,3 @@
-# Dairy Goods Sales Analysis Dashboard | Power BI
 
 An interactive Power BI project for exploring dairy goods revenue, product performance, brands, locations, farm size, and sales channels. The dashboard presents high-level sales KPIs alongside product and regional views to support clear, data-informed analysis.
 
@@ -167,7 +166,7 @@ The `screenshots/` directory and image files are placeholders for dashboard capt
 ## Connect With Me
 
 - **GitHub:** [iam-vishal-kumar](https://github.com/iam-vishal-kumar)
-- **LinkedIn:** [Add LinkedIn profile URL]
+- **LinkedIn:** [[Add LinkedIn profile UR](https://www.linkedin.com/in/vishal-kumar-8761022b0/)]
 
 ## Conclusion
 
