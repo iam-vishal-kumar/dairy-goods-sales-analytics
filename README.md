@@ -50,8 +50,6 @@ Values are documented as supplied for this project. Metric definitions and calcu
 
 ## Dashboard Preview
 
-Add report screenshots to the `screenshots/` directory using the filenames below.
-
 ### Page 1 — Sales Performance Dashboard
 
 ![Sales Performance Dashboard](screenshots/dashboard-page-1.png)
@@ -130,8 +128,6 @@ dairy-goods-sales-analytics/
     └── dashboard-page-2.png
 ```
 
-The `screenshots/` directory and image files are placeholders for dashboard captures; add them to the repository to display the previews above.
-
 ## How to Run the Project
 
 1. Download or clone the repository: `https://github.com/iam-vishal-kumar/dairy-goods-sales-analytics`.
@@ -152,7 +148,6 @@ The `screenshots/` directory and image files are placeholders for dashboard capt
 
 ## Future Improvements
 
-- Add dashboard screenshots to the `screenshots/` directory.
 - Document the dataset source, attribution, and metric definitions.
 - Add verified findings for leading products, brands, states, and channels.
 - Document the report's refresh and data-source configuration.
